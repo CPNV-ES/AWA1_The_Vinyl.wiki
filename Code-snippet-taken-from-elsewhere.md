@@ -18,3 +18,6 @@ To accomplish this, we referred to the documentation for both the SDK and the We
 [Web API](https://developer.spotify.com/documentation/web-api)
 [SDK](https://github.com/spotify/spotify-web-api-ts-sdk)
 This allows us to authenticate, add music to the queue and play a track.
+
+## ChatGPT
+

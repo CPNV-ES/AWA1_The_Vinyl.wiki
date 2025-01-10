@@ -7,6 +7,7 @@ To be able to listen to music directly from Vinyl, we used the Playback system p
 To achieve this, we utilized the official SDK and referred to their documentation:
 
 [Playback SDK](https://developer.spotify.com/documentation/web-playback-sdk)
+
 This allows us to stream audio through the browser.
 
 ## Web API
@@ -17,6 +18,7 @@ To accomplish this, we referred to the documentation for both the SDK and the We
 
 [Web API](https://developer.spotify.com/documentation/web-api)
 [SDK](https://github.com/spotify/spotify-web-api-ts-sdk)
+
 This allows us to authenticate, add music to the queue and play a track.
 
 ## ChatGPT

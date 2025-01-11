@@ -23,3 +23,4 @@ This allows us to authenticate, add music to the queue and play a track.
 
 ## ChatGPT
 
+We've not used ChatGPT for this project in any ways. BUT we've used Github Copilot as we're using it integrated in our IDEs. Therefor, we've not asked it to create code explicitly.

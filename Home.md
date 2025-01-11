@@ -1,1 +1,1 @@
-Welcome to the AWA1_The_Vinyl wiki!
+The Vinyl is a unique web app that lets users experience their favorite modern tracks on a retro vinyl player interface. By connecting to their premium Spotify account, users can enjoy the nostalgic aesthetic of vintage vinyl while listening to their curated albums and tracks.
